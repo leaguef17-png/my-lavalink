@@ -1,0 +1,39 @@
+server:
+  port: 10000
+  address: 0.0.0.0
+lavalink:
+  server:
+    password: "my_secret_password_123" # <--- غير هذا الرقم السري واكتب باسوورد خاص بك وتذكره جيدًا للربط بالبوت
+    sources:
+      youtube: true
+      bandcamp: true
+      soundcloud: true
+      twitch: true
+      vimeo: true
+      http: true
+      local: false
+    filters:
+      volume: true
+      equalizer: true
+      timescale: true
+      pitch: true
+      speed: true
+    bufferDurationMs: 400
+    youtubePlaylistLoadLimit: 6
+    playerUpdateInterval: 5
+    youtubeSearchEnabled: true
+    soundcloudSearchEnabled: true
+    scTrackSearchLimit: 10
+metrics:
+  prometheus:
+    enabled: false
+    endpoint: /metrics
+sentry:
+  dsn: ""
+  environment: ""
+logging:
+  file:
+    path: ./logs/lavalink.log
+  level:
+    root: INFO
+    lavalink: INFO
